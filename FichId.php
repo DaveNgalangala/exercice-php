@@ -17,3 +17,9 @@ var_dump($nom);
 var_dump($age);
 var_dump($tva);
 var_dump($homme);
+
+$temp = $nom;
+$nom = $ville;
+$ville = $temp;
+
+echo "Après l'échange, je m'appelle " . $nom . " et j'habite à " . $ville . ".\n";
