@@ -11,6 +11,21 @@ $eleve = [
 
 $Notes = [10, 12, 20, 15, 18];
 
+$BaEleves = [
+    [
+        "Nom" => "Kasongo",
+        "age" => 25 
+    ],
+    [
+        "Nom" => "Mawanga",
+        "age" => 25 
+    ],
+    [
+        "Nom" => "Kamanda",
+        "age" => 12 
+    ]
+];
+
 $nom = "Dave";
 $age = 30;
 $ville = "Kinshasa";
@@ -39,4 +54,8 @@ echo  $eleve[0]["Prenom"] . " a " . $eleve[0]["Note"][1] . " en maths.\n";
 count($Notes);
 echo "La premiere note est ".$Notes[0]." et la derniere est ".$Notes[4] ."\n";
 $Notes [] = 5 ;
-print_r($Notes);
+print_r($Notes); 
+
+echo "\n le premier eleve s'appelle ". $BaEleves[0]["Nom"]."\n";
+$BaEleves[2]["age"] = 10 ; 
+print_r($BaEleves);
