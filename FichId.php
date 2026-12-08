@@ -3,7 +3,7 @@
 $nom = "Dave";
 $age = 30;
 $ville = "Kinshasa";
-$homme = true;
+$man = true; // Je suis un homme
 
 $prix = 250;
 $tva = 0.18;
@@ -16,7 +16,7 @@ echo "Le prix TTC est de " . $TTC . " FC.\n";
 var_dump($nom);
 var_dump($age);
 var_dump($tva);
-var_dump($homme);
+var_dump($man); // Je suis un homme
 
 $temp = $nom;
 $nom = $ville;
