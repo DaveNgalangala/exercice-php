@@ -35,3 +35,8 @@ $ville = $temp;
 
 echo "Après l'échange, je m'appelle " . $nom . " et j'habite à " . $ville . ".\n";
 echo  $eleve[0]["Prenom"] . " a " . $eleve[0]["Note"][1] . " en maths.\n";
+
+count($Notes);
+echo "La premiere note est ".$Notes[0]." et la derniere est ".$Notes[4] ."\n";
+$Notes [] = 5 ;
+print_r($Notes);
