@@ -1,9 +1,9 @@
 <?php
 $notes =0;
-$notes = readline("Entrez votre notes : \n");
+$notes = (int) readline("Entrez votre notes : \n");
 while($notes > 20){
     echo "Erreur c'est sur 20 ";
-    $notes = readline("Entrez votre notes : \n");  
+    $notes = (int) readline("Entrez votre notes : \n");  
 }
 if($notes <= 10){
     echo " Insuffisant ";
