@@ -1,4 +1,15 @@
 <?php
+$eleve = [
+    [
+        "Nom" => "Nkwey",
+        "Prenom" => "Salem",
+        "age" => 39 ,
+        "Note" => [10,12,20]
+
+    ]
+];
+
+$Notes = [10, 12, 20, 15, 18];
 
 $nom = "Dave";
 $age = 30;
@@ -23,3 +34,4 @@ $nom = $ville;
 $ville = $temp;
 
 echo "Après l'échange, je m'appelle " . $nom . " et j'habite à " . $ville . ".\n";
+echo  $eleve[0]["Prenom"] . " a " . $eleve[0]["Note"][1] . " en maths.\n";
